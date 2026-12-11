@@ -18,6 +18,7 @@ jobs:
           bindings: geode-sdk/bindings
           bindings-ref: main
           combine: true
+          sdk: nightly
           target: ${{ matrix.target }}
   package:
     name: Package builds
